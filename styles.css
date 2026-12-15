@@ -2,15 +2,15 @@
 /* General styling */
 body {
     font-family: "Encode Sans Expanded", sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
+    background-color: #101010;
+    color: #eeeeee;
     margin: 0;
     padding: 0;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
+    /* background-color: #ffffff; */
     padding: 5px;
 }
 
@@ -24,17 +24,18 @@ header {
 #profile-photo {
     width: 140px;
     height: 140px;
-    border-radius: 10%;
-    border: 1px solid #000000;
+    border-radius: 30%;
+    border: 1px solid #ffffff;
 }
 
 #myAddress {
     font-family: "Fira Sans", sans-serif;
     line-height: 20px;
+    color: #eeeeee;
 }
 
 #myAddress h2 {
-    color:#141414;
+    color:#eeeeee;
     margin-bottom: 15px;
 }
 
@@ -44,7 +45,21 @@ header {
 }
 
 #myAddress a:hover{
-    color: #06b6d4;
+    color: #ffffff;
+    text-shadow:
+    0 0 3px #ffffff,
+    0 0 8px #67e8f9,
+    0 0 18px #06b6d4,
+    0 0 36px rgba(8, 145, 178, 0.75),
+    0 0 64px rgba(14, 116, 144, 0.45);
+}
+
+hr {
+    height: 1px;
+    color: #eeeeee;
+    background: #eeeeee;
+    font-size: 0;
+    border: 0;
 }
 
 /* Navigation */
@@ -52,7 +67,7 @@ header {
     text-align: center;
     font-size: 20px;
     padding: 25px;
-    background-color: #141414;
+    background-color: #0f0f0f;
 
 }
 
@@ -75,6 +90,9 @@ header {
 
 /* Main content */
 main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     /* width:300px; */
 }
 
@@ -91,9 +109,15 @@ section {
 /* Section headings */
 .highlighted {
     text-align: center;
-    color:rgb(0, 131, 131);
+    color:rgb(228, 228, 228);
     border-bottom:rgb(0, 131, 131);
     padding-bottom: 10px;
+        text-shadow:
+    0 0 3px #ffffff,
+    0 0 8px #67e8f9,
+    0 0 18px #06b6d4,
+    0 0 36px rgba(8, 145, 178, 0.75),
+    0 0 64px rgba(14, 116, 144, 0.45);
 }
 
 /* Lists */
@@ -111,7 +135,7 @@ table, td, th {
 
 /* Footer */
 footer {
-    background-color: #141414;
+    background-color: #0f0f0f;
     color: #ffffff;
     text-align: center;
     line-height: 50px;
